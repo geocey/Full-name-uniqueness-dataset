@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dataset/
+data/
+output/
+*.duckdb
+*.duckdb.wal
+*.csv.gz
+duckdb_temp/
