@@ -145,6 +145,26 @@ You can use one of these approaches:
 4. **VS Code DuckDB extensions**, where available
 
 The included Python scripts are the simplest and most reproducible option.
+## Source dataset
+
+This software was developed to process the Name Dataset created by Philippe Rémy:
+
+- Repository: https://github.com/philipperemy/name-dataset
+- Author: Philippe Rémy
+- Dataset title: Name Dataset
+- Licence: Apache License 2.0
+- Data description: approximately 491 million name records from 106 countries
+
+The original dataset is not included in this repository. Users must obtain it from the original source and comply with its licence and terms.
+
+This repository provides only independent software for deriving country-wise full-name frequencies, empirical probabilities and Shannon self-information values.
+
+## Reference corpus
+
+The implementation was evaluated using the Name Dataset by Philippe Rémy, a large-scale name corpus containing country-separated personal-name records.
+
+Rémy, P. Name Dataset. GitHub repository.
+https://github.com/philipperemy/name-dataset
 
 ## Data note
 
