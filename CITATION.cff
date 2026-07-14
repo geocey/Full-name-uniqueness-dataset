@@ -8,4 +8,4 @@ authors:
 version: "1.0.0"
 date-released: "2026-07-14"
 license: MIT
-repository-code: "https://github.com/YOUR-USERNAME/full-name-uniqueness-duckdb"
+repository-code: "https://github.com/geocey/full-name-uniqueness-duckdb"
